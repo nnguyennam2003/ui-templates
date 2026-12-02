@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+input {
+  outline: none;
+}
+
+:root {
+  --bg-black: #4a4a4a;
+  --bg-yellow: #ffe270;
+  --bg-light-yellow: #f3e5c3;
+  --bg-btn: #8e8e93;
+
+  --text-gray: #888b90;
+  --text-blue: #144aa8;
+  --text-black: #2b2b2b;
+
+  --white: #ffffff;
+}

@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+:root {
+    --black-primary: #282828;
+    --black-secondary: #b7b7b7;
+    --black-background: #3b3b3b;
+    --gray-border: #d7d5d5;
+    --red: #f34949;
+    --white: #ffffff;
+}

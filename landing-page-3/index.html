@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layout 2</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="header">
+      <div class="header_left">
+        <figure class="header_logo">
+          <img src="./assets/images/logo.png" alt="LOGO" />
+        </figure>
+
+        <nav class="header_menu">
+          <ul class="menu">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#concepts">Our Concepts</a></li>
+            <li><a href="#innovation">Innovation</a></li>
+            <li><a href="#contact">Work with us</a></li>
+            <li><a href="#footer">Where we are</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header_right">
+        <form class="header_search" action="javaScript:void(0)">
+          <div class="header_search_wrapper">
+            <input type="text" placeholder="Search..." />
+            <button>
+              <img src="./assets/icons/search_icon.png" alt="SEARCH" />
+            </button>
+          </div>
+        </form>
+
+        <div class="header_social">
+          <div class="multi_language">
+            <button>English</button>
+            <button>Vietnamese</button>
+          </div>
+
+          <ul class="social">
+            <li><a href="javaScript:void(0)">About us</a></li>
+            <li><a href="javaScript:void(0)">News</a></li>
+            <li><a href="javaScript:void(0)">Contact</a></li>
+          </ul>
+        </div>
+
+        <button class="header_burger">
+          <img
+            src="./assets/icons/menu_mobile.svg"
+            alt="MENU"
+            width="40"
+            height="40"
+          />
+        </button>
+
+        <!-- sidebar -->
+        <nav class="header_sidebar" id="header_sidebar">
+          <div class="sidebar_head_wrapper">
+            <div class="sidebar_logo">MENU</div>
+            <button class="close_sidebar" id="close_sidebar">&times;</button>
+          </div>
+
+          <div class="sidebar_search_wrapper">
+            <form action="javaScript:void(0)">
+              <input type="text" placeholder="Search..." />
+              <button>
+                <img src="./assets/icons/search_icon.png" alt="SEARCH" />
+              </button>
+            </form>
+          </div>
+
+          <div class="sidebar_menu_wrapper">
+            <ul class="sidebar_menu_list">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#concepts">Our Concepts</a></li>
+              <li><a href="#innovation">Innovation</a></li>
+              <li><a href="#contact">Work with us</a></li>
+              <li><a href="#footer">Where we are</a></li>
+            </ul>
+
+            <ul class="sidebar_social">
+              <li><a href="javascript:void(0)">About us</a></li>
+              <li><a href="javascript:void(0)">News</a></li>
+              <li><a href="javascript:void(0)">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar_language_wrapper">
+            <div class="sidebar_language_title">Language</div>
+            <div class="sidebar_language_items">
+              <button class="active">English</button>
+              <button>Vietnamese</button>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- main -->
+    <main>
+      <!-- hero -->
+      <section class="section_hero" id="hero">
+        <h1 class="hero_title">
+          you will <strong>find us</strong> in more than
+          <strong>100</strong> airports worldwide <br />
+          we create culinary experiences to ensure you&rsquo;re
+        </h1>
+        <figure class="hero_scroll">
+          <img src="./assets/icons/scroll_icon.png" alt="SCROLL" />
+          <p>Scroll Down</p>
+        </figure>
+      </section>
+
+      <!-- concepts -->
+      <section class="section_concepts" id="concepts">
+        <div class="concepts_wrapper">
+          <a href="javaScript:void(0)" class="concept_item item_1">
+            <div class="concept_background">
+              <figure class="concept_icon">
+                <img src="./assets/icons/white_our_concept.png" alt="CONCEPT" />
+                <img src="./assets/icons/black_our_concept.png" alt="CONCEPT" />
+              </figure>
+              <h2 class="concept_title">Our Concepts</h2>
+            </div>
+          </a>
+
+          <a href="javaScript:void(0)" class="concept_item item_2">
+            <div class="concept_background">
+              <figure class="concept_icon">
+                <img src="./assets/icons/white_work_with_us.png" alt="CONCEPT" />
+                <img src="./assets/icons/black_work_with_us.png" alt="CONCEPT" />
+              </figure>
+              <h2 class="concept_title">Work with us</h2>
+            </div>
+          </a>
+
+          <a href="javaScript:void(0)" class="concept_item item_3">
+            <div class="concept_background">
+              <figure class="concept_icon">
+                <img src="./assets/icons/white_where_we_are.png" alt="CONCEPT" />
+                <img src="./assets/icons/black_where_we_are.png" alt="CONCEPT" />
+              </figure>
+              <h2 class="concept_title">Where we are</h2>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- innovation -->
+      <section class="section_innovation" id="innovation">
+        <div class="innovation_wrapper">
+          <div class="innovation_top">
+            <figure class="innovation_top_img">
+              <img src="./assets/images/news_n_awards.png" alt="INNOVATION" />
+            </figure>
+            <div class="innovation_top_text">
+              <h2 class="innovation_title">News & awards</h2>
+              <h3 class="innovation_subtitle">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua
+              </h3>
+              <p class="innovation_date">November 11, 2016</p>
+              <p class="innovation_excerpt">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempo. Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit.
+              </p>
+              <button class="innovation_btn">Read more</button>
+              <ul class="innovation_pagi">
+                <li><a href="javaScript:void(0)">1</a></li>
+                <li><a href="javaScript:void(0)">2</a></li>
+                <li><a href="javaScript:void(0)">3</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="innovation_bottom">
+            <div class="innovation_bottom_text">
+              <h2 class="innovation_title">Innovation</h2>
+              <h3 class="innovation_subtitle">
+                Case Study Recycling Coca-Cola Bottles
+              </h3>
+              <p class="innovation_excerpt">
+                We are constantly exploring ways to implement sustainable
+                innovation. One example is a recycling initiative we...
+              </p>
+              <button class="innovation_btn">Read more</button>
+              <ul class="innovation_pagi">
+                <li><a href="javaScript:void(0)">1</a></li>
+                <li><a href="javaScript:void(0)">2</a></li>
+                <li><a href="javaScript:void(0)">3</a></li>
+              </ul>
+            </div>
+            <figure class="innovation_bottom_img">
+              <img src="./assets/images/inovations.png" alt="INNOVATION" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section class="section_contact" id="contact">
+        <div class="contact_wrapper">
+          <div class="contact_item">
+            <p>CONTACT GIA KHANG</p>
+          </div>
+          <a href="javaScript:void(0)" class="contact_item">
+            <img src="./assets/icons/new_n_awards.png" alt="CONCEPT" />
+            <p>NEWS & AWARDS</p>
+          </a>
+          <a href="tel:+84908261537" class="contact_item">
+            <img src="./assets/icons/phone.png" alt="CONCEPT" />
+            <p>+84 0908 261 537</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer" id="footer">
+      <figure class="footer_logo">
+        <img src="./assets/images/logo_footer.png" alt="LOGO" />
+      </figure>
+      <div class="footer_info">
+        <h3>Privacy and Legal</h3>
+        <address>P.O.Box 75041, 1117 ZN Schiphol, The Netherlands</address>
+        <p>+31 20 6034603</p>
+      </div>
+      <div class="footer_copyright">
+        <p>Feeling good on the move &#xae;</p>
+      </div>
+    </footer>
+
+    <!-- scripts -->
+    <script>
+      const sidebar = document.getElementById("header_sidebar");
+      const openBtn = document.querySelector(".header_burger");
+      const closeBtn = document.getElementById("close_sidebar");
+
+      openBtn.addEventListener("click", function () {
+        sidebar.classList.add("active");
+      });
+      closeBtn.addEventListener("click", function () {
+        sidebar.classList.remove("active");
+      });
+
+      window.addEventListener("click", function (e) {
+        if (!sidebar.contains(e.target) && !openBtn.contains(e.target)) {
+          sidebar.classList.remove("active");
+        }
+      });
+
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector(".header");
+        if (window.scrollY > 0) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      document
+        .querySelectorAll(".sidebar_language_items button")
+        .forEach((btn) => {
+          btn.addEventListener("click", function () {
+            document
+              .querySelectorAll(".sidebar_language_items button")
+              .forEach((b) => b.classList.remove("active"));
+            this.classList.add("active");
+          });
+        });
+    </script>
+  </body>
+</html>

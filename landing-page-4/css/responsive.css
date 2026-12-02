@@ -1,0 +1,130 @@
+/* Tablet */
+@media screen and (max-width: 63.9375em) {
+  /* style common */
+  .container {
+    width: 80%;
+  }
+
+  main {
+    margin-top: 80px;
+  }
+
+  /* header style */
+  .header .header_wrapper {
+    height: 70px;
+  }
+
+  .header_navbar {
+    display: none;
+  }
+
+  .header_burger {
+    display: block;
+  }
+
+  /* hero style */
+  .hero_wrapper .hero_heading {
+    font-size: 80px;
+  }
+
+  /* main style */
+  .menu_wrapper .menu_list {
+    flex-direction: column;
+    width: 100%;
+    gap: 24px;
+  }
+
+  .featured_contents .featured_galleries .item {
+    max-width: 300px;
+  }
+
+  .menu_list .item {
+    width: 100%;
+    height: auto;
+    min-width: 0;
+  }
+
+  /* footer style */
+  .footer_wrapper .footer_address:nth-child(2) {
+    margin-left: 0;
+  }
+
+  .footer_wrapper .footer_links {
+    margin-left: 0;
+  }
+
+  .footer_wrapper .footer_information {
+    margin-left: 0;
+  }
+
+  .footer_wrapper {
+    flex-direction: column-reverse;
+    gap: 40px;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 46.1875em) {
+  /* hero style */
+  .hero_wrapper .hero_heading {
+    font-size: 50px;
+  }
+
+  .hero_wrapper .hero_text {
+    margin: 0 auto;
+    width: 80%;
+  }
+
+  /* main style */
+  .menu_wrapper .menu_list {
+    margin-bottom: 50px;
+  }
+
+  .section_featured,
+  .section_gallery {
+    margin-top: 90px;
+  }
+
+  .featured_wrapper .featured_heading .featured_title::after {
+    display: none;
+  }
+
+  .featured_contents {
+    margin-top: 50px;
+  }
+
+  .featured_contents .featured_galleries {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .featured_contents .featured_galleries .item {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .featured_contents .item_wrapper .item_img {
+    max-height: fit-content;
+  }
+
+  .featured_contents .item_wrapper img {
+    width: 100%;
+    height: auto;
+  }
+
+  .section_gallery .gallery_title::after {
+    width: 100px;
+  }
+
+  .section_gallery .gallery_wrapper {
+    margin-top: 40px;
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .gallery_center,
+  .gallery_right {
+    gap: 20px;
+  }
+}
