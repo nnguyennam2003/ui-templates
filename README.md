@@ -4,7 +4,7 @@ A collection of landing pages and layouts that I coded **by hand** from Figma de
 
 ## What this repo shows
 
-- Turning a Figma design into clean, semantic HTML and well-organised CSS (BEM-style class names, a reset file, separate layout/component styles)
+- Turning a Figma design into clean, semantic HTML and well-organised CSS (consistent class naming, a reset file, separate responsive styles)
 - Matching fonts, colours, spacing and sizes to the design
 - Responsive layouts with media queries (templates 2-5)
 - Vanilla JavaScript for interactions, such as the mobile sidebar menu and dynamically rendered repeated sections
